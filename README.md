@@ -26,7 +26,7 @@ Talk about your startup naturally. The **router** detects which stage you're in 
 | `startup-stage-router` | Skill | Entry point. Classifies stage by intent, enforces evidence gates, hands off |
 | `startup-idea-validation` | Skill | Stage 1 — problem interview, one-feature prototype, test plan, verdict |
 | `startup-v1-scope` | Skill | Stage 2 — v1 job, in/out list, success metric, spec before code |
-| `startup-launch-ops` | Skill | Stage 3 — shipping cadence, spec definition-of-ready, bug triage, weekly metrics |
+| `startup-launch-ops` | Skill | Stage 3 — shipping cadence, spec definition-of-ready, bug triage, weekly metrics, first-customers sales motion |
 | `startup-scale-delegation` | Skill | Stage 4 — decision map, away-week test, delegation plan |
 | `stage-router` | Agent | Classifies stage from material (repo, docs, metrics) and returns a verdict. Read-only |
 
@@ -68,6 +68,7 @@ sdd-kit is optional. Without it, Stage 2 writes the spec itself.
 - "I have an idea for an app for climbing gyms" → Stage 1
 - "Talked to 8 physios, 6 want it — what do I build first?" → Stage 2
 - "We launched last week and bugs are everywhere" → Stage 3
+- "I have paying users. How do I sell this to more?" → Stage 3
 - "אנחנו 5 אנשים וכל אישור עובר דרכי" → Stage 4
 
 ## Setup

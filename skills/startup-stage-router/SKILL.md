@@ -20,7 +20,7 @@ Route the user to exactly one stage skill based on intent and evidence. Reply in
 |---|---|---|
 | 1 Idea | `startup-idea-validation` | Is this worth building? |
 | 2 Build first | `startup-v1-scope` | What should v1 do — and leave out? |
-| 3 Launch | `startup-launch-ops` | Which processes are being skipped? |
+| 3 Launch | `startup-launch-ops` | Which processes are being skipped — including how you sell? |
 | 4 Scale | `startup-scale-delegation` | Does the company hold up without the founder? |
 
 Between Stage 2 and Stage 3, the build loop (specs → implement → validate) belongs to **sdd-kit** when it's installed. If `STATE.md` says `Build loop: sdd-kit` and the user asks to spec, implement or validate a feature, route to `sdd-router` instead of a Mentor Me stage.
@@ -31,7 +31,7 @@ Detailed intent signals and edge cases: `references/routing-rules.md`.
 
 0. **Resume from state.** If `.mentor-me/STATE.md` exists in the working folder, read it first (and nothing else from `.mentor-me/` yet). Default to its current stage and open item unless the message clearly targets another stage. If the user pastes a handoff block from an earlier chat, treat it as the state.
 1. **Explicit request wins.** If the user names a stage or asks for a specific deliverable (problem interview, v1 spec, bug triage, decision map), route there directly.
-2. **Read intent signals.** Match the message against the signals in `references/routing-rules.md`. Look at verbs and nouns: "idea / validate / is it worth" → 1; "MVP / first version / scope / spec" → 2; "launch / users / bugs / shipping / metrics" → 3; "team / hiring / bottleneck / delegate / without me" → 4.
+2. **Read intent signals.** Match the message against the signals in `references/routing-rules.md`. Look at verbs and nouns: "idea / validate / is it worth" → 1; "MVP / first version / scope / spec" → 2; "launch / users / bugs / shipping / metrics / selling / first customers / pricing" → 3; "team / hiring / bottleneck / delegate / without me" → 4.
 3. **Check the evidence gate.** Never skip a stage the user hasn't earned:
    - Routing to 2 requires some validation evidence (real users with the problem). If none, route to 1 and say why in one line.
    - Routing to 3 requires a product in or near users' hands.

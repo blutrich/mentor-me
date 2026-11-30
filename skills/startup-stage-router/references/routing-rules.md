@@ -14,8 +14,8 @@
 - Evidence state: problem validated with real people; prototype tested or tested-ish
 
 ### Stage 3 — Launch (`startup-launch-ops`)
-- "launching", "we have users", "bugs piling up", "how often should we ship", "release process", "metrics", "weekly report", "triage", "things are chaotic"
-- Hebrew: "השקה", "יש לנו משתמשים", "באגים", "תהליך שחרור", "דוח שבועי", "מדדים"
+- "launching", "we have users", "bugs piling up", "how often should we ship", "release process", "metrics", "weekly report", "triage", "things are chaotic", "how do I sell this", "first customers", "which channel", "pricing", "sales calls"
+- Hebrew: "השקה", "יש לנו משתמשים", "באגים", "תהליך שחרור", "דוח שבועי", "מדדים", "איך למכור", "לקוחות ראשונים", "תמחור"
 - Evidence state: product live or about to be, users giving feedback
 
 ### Stage 4 — Scale (`startup-scale-delegation`)
@@ -39,6 +39,8 @@
 | "Talked to 8 gym owners, 6 want it. What do I build first?" | 2 | Validated, asks about scope |
 | "Let's build the MVP" (no validation mentioned) | Ask once, or 1 with note | Gate not passed |
 | "We launched last week and bugs are everywhere" | 3 | Live product, process gap |
+| "I have paying users. How do I sell this to more?" | 3 | Live product, sales motion (process 5) |
+| "How do I sell this?" (no product, no validation) | 1 | Nothing to sell yet; the test plan in Stage 1 is the first sale |
 | "I can't take a week off, everything stalls" | 4 | Founder bottleneck |
 | "יש לי רעיון לאפליקציה לפיזיותרפיסטים" | 1 | Idea |
 | "אנחנו 5 אנשים וכל אישור עובר דרכי" | 4 | Team + bottleneck |
