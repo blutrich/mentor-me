@@ -45,6 +45,22 @@ Talk about your startup naturally. The **router** detects which stage you're in 
 - Heavy material is read by the `stage-router` agent in its own context, which returns only a verdict.
 - In plain chat without file access, each stage prints a compact handoff block to paste into the next chat.
 
+## Works with sdd-kit
+
+[sdd-kit](https://github.com/blutrich/sdd-kit) is a Spec-Driven Development harness. Mentor Me decides **what** v1 is and **why**; sdd-kit owns **how** it gets specified, built and proven.
+
+- Stage 2 ends by handing the v1 scope to `/sdd-constitution` and `/sdd-plan` (IN list → Deliverables, OUT list → Out of Scope, success metric → Success Criteria).
+- Stage 3 adopts sdd-kit's gates as the definition-of-ready instead of inventing a template.
+- Both install from this repo's marketplace:
+
+```
+/plugin marketplace add blutrich/mentor-me
+/plugin install mentor-me@mentor-me
+/plugin install sdd-kit@mentor-me
+```
+
+sdd-kit is optional. Without it, Stage 2 writes the spec itself.
+
 ## Usage examples
 
 - "I have an idea for an app for climbing gyms" → Stage 1

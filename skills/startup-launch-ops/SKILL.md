@@ -25,7 +25,7 @@ Ask: team size, who ships code (people and/or Claude Code), current release habi
 - Rollback rule
 
 **2. Spec definition-of-ready (before Claude Code builds a feature)**
-A feature can't start until the spec has:
+If sdd-kit is installed or the project has a `specs/` Constitution, don't invent a new template: adopt sdd-kit's gates and its requirements / plan / validation templates as the definition-of-ready, and spend this step only on who approves specs and how fast. Otherwise, a feature can't start until the spec has:
 - Problem + user it serves
 - Acceptance criteria (testable)
 - Non-goals

@@ -23,6 +23,8 @@ Route the user to exactly one stage skill based on intent and evidence. Reply in
 | 3 Launch | `startup-launch-ops` | Which processes are being skipped? |
 | 4 Scale | `startup-scale-delegation` | Does the company hold up without the founder? |
 
+Between Stage 2 and Stage 3, the build loop (specs → implement → validate) belongs to **sdd-kit** when it's installed. If `STATE.md` says `Build loop: sdd-kit` and the user asks to spec, implement or validate a feature, route to `sdd-router` instead of a Mentor Me stage.
+
 Detailed intent signals and edge cases: `references/routing-rules.md`.
 
 ## Routing procedure

@@ -3,12 +3,23 @@
   "owner": {
     "name": "Ofer Blutrich"
   },
+  "metadata": {
+    "description": "Ofer Blutrich's plugins: Mentor Me (founder playbook) and sdd-kit (spec-driven development)."
+  },
   "plugins": [
     {
       "name": "mentor-me",
       "source": "./",
       "description": "Four-stage founder playbook with an intent router. Every stage ends by arguing against the next step.",
-      "version": "0.2.0"
+      "version": "0.3.0"
+    },
+    {
+      "name": "sdd-kit",
+      "source": {
+        "source": "github",
+        "repo": "blutrich/sdd-kit"
+      },
+      "description": "Spec-Driven Development harness: Constitution + Plan/Implement/Validate/Replan loop with grounding discipline. Pairs with Mentor Me after Stage 2."
     }
   ]
 }

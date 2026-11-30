@@ -28,7 +28,8 @@
 1. Explicit deliverable beats vague stage words ("write a bug triage process" → 3, even if they say "early stage").
 2. When two stages match, pick the EARLIER stage whose gate isn't passed yet.
 3. "Argue against my idea/plan" with no stage context → Stage 1 if pre-product, otherwise the stage matching what the plan is about.
-4. Off-topic (fundraising, legal entity setup, pitch deck design) → say it's outside the playbook in one line, help directly, and offer the nearest stage if relevant.
+4. Feature-level engineering ("spec this feature", "implement the plan", "is it done") with sdd-kit installed → `sdd-router`. Without sdd-kit → Stage 2 if v1 isn't defined yet, else answer directly.
+5. Off-topic (fundraising, legal entity setup, pitch deck design) → say it's outside the playbook in one line, help directly, and offer the nearest stage if relevant.
 
 ## Examples
 

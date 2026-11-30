@@ -33,7 +33,9 @@ The OUT list matters as much as the IN list. Common OUT candidates: teams/multi-
 One metric that shows v1 works (activation or repeat use, not signups), with a target and a time window.
 
 ## Step 5 — v1 spec
-Write a concise spec ready for Claude Code:
+**If sdd-kit is available** (see `references/sdd-kit-bridge.md`), skip this step: run the Step 6 gate on the scope, then hand off to sdd-kit using the bridge procedure. sdd-kit writes the specs and owns the build loop.
+
+Otherwise, write a concise spec ready for Claude Code:
 - User flow (numbered steps, happy path only)
 - Screens / endpoints / data entities
 - Acceptance criteria per IN item
