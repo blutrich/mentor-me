@@ -17,9 +17,11 @@
       "name": "sdd-kit",
       "source": {
         "source": "github",
-        "repo": "blutrich/sdd-kit"
+        "repo": "blutrich/sdd-kit",
+        "sha": "349eebed32c4598f0922ef25eb3780f2b28c6ffd"
       },
-      "description": "Spec-Driven Development harness: Constitution + Plan/Implement/Validate/Replan loop with grounding discipline. Pairs with Mentor Me after Stage 2."
+      "description": "Spec-Driven Development harness: Constitution + Plan/Implement/Validate/Replan loop with grounding discipline. Pairs with Mentor Me after Stage 2.",
+      "version": "0.5.0"
     }
   ]
 }

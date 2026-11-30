@@ -51,7 +51,7 @@ Talk about your startup naturally. The **router** detects which stage you're in 
 
 - Stage 2 ends by handing the v1 scope to `/sdd-constitution` and `/sdd-plan` (IN list → Deliverables, OUT list → Out of Scope, success metric → Success Criteria).
 - Stage 3 adopts sdd-kit's gates as the definition-of-ready instead of inventing a template.
-- Both install from this repo's marketplace:
+- Both install from this repo's marketplace (sdd-kit pinned to v0.5.0):
 
 ```
 /plugin marketplace add blutrich/mentor-me
