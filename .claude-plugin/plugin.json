@@ -1,12 +1,12 @@
 {
   "name": "mentor-me",
   "displayName": "Mentor Me",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Four-stage founder playbook: validate the idea, scope v1, set up launch ops, delegate to scale. A router detects your stage from intent, and every stage ends by arguing against the next step.",
   "author": {
     "name": "Ofer Blutrich"
   },
-  "homepage": "https://github.com/blutrich/mentor-me",
+  "homepage": "https://claude-mentor-me.base44.app",
   "repository": "https://github.com/blutrich/mentor-me",
   "documentationUrl": "https://github.com/blutrich/mentor-me#readme",
   "supportUrl": "https://github.com/blutrich/mentor-me/issues",
