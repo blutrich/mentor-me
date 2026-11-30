@@ -4,7 +4,7 @@ description: >
   This skill should be used at or near launch when the user asks "which processes am I skipping",
   "set up our release process", "how should we triage bugs", "build a weekly metrics report",
   "spec template for Claude Code", "תהליך שחרור", "דוח מדדים שבועי". Designs a lightweight operating
-  system: shipping cadence, spec definition-of-ready, bug triage, weekly metrics. Stage 3 of Mento Me.
+  system: shipping cadence, spec definition-of-ready, bug triage, weekly metrics. Stage 3 of Mentor Me.
 metadata:
   version: "0.1.0"
   stage: "3"

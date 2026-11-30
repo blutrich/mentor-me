@@ -4,7 +4,7 @@ description: >
   This skill should be used when the user has a startup or product idea and wants to know if it's
   worth building — "is this idea worth building", "validate my idea", "interview me about the problem",
   "should I build X", "יש לי רעיון", "שווה לבנות?". Runs a problem interview, scopes a one-feature
-  prototype, plans a user test and ends with a devil's-advocate verdict. Stage 1 of Mento Me.
+  prototype, plans a user test and ends with a devil's-advocate verdict. Stage 1 of Mentor Me.
 metadata:
   version: "0.1.0"
   stage: "1"

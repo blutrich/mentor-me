@@ -4,7 +4,7 @@ description: >
   This skill should be used when a founder is scaling and says "everything goes through me",
   "I'm the bottleneck", "can the company run without me", "what should I delegate", "I can't take a week off",
   "הכל עובר דרכי", "מה להאציל". Maps every decision and approval through the founder, runs the
-  away-week test and builds a delegation plan. Stage 4 of Mento Me.
+  away-week test and builds a delegation plan. Stage 4 of Mentor Me.
 metadata:
   version: "0.1.0"
   stage: "4"

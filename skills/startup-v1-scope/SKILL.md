@@ -4,7 +4,7 @@ description: >
   This skill should be used after an idea is validated, when the user asks "what should I build first",
   "scope my MVP", "define v1", "write the spec before Claude Code builds", "מה לבנות קודם", "אפיון ל-MVP".
   Defines v1's single job, an explicit in/out list, a success metric and a spec before any code.
-  Stage 2 of Mento Me.
+  Stage 2 of Mentor Me.
 metadata:
   version: "0.1.0"
   stage: "2"

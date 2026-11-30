@@ -1,11 +1,11 @@
 {
-  "name": "mento-me",
+  "name": "mentor-me",
   "owner": {
     "name": "Ofer Blutrich"
   },
   "plugins": [
     {
-      "name": "mento-me",
+      "name": "mentor-me",
       "source": "./",
       "description": "Four-stage founder playbook with an intent router. Every stage ends by arguing against the next step.",
       "version": "0.1.0"

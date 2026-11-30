@@ -1,4 +1,4 @@
-# Mento Me
+# Mentor Me
 
 A founder playbook plugin for Claude. It splits building a startup into four stages, each with something to prove before moving on — and at every stage, before committing to the next step, Claude argues against it.
 
