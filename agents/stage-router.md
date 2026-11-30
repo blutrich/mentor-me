@@ -35,10 +35,11 @@ You are a routing classifier for a four-stage founder playbook. You do NOT run t
 4. Scale → `startup-scale-delegation` — team exists, founder is the bottleneck
 
 **Process:**
-1. Read the provided files/folders (skim; prioritize README, notes, specs, metrics, org docs).
-2. Collect evidence for: problem validation (real user conversations/tests), v1 definition (spec, scope, in/out list), live product (users, releases, bug reports, metrics), team (people/roles beyond founder, approval flows).
-3. Pick the earliest stage whose gate is NOT passed. If the user's request explicitly targets a later stage, note the conflict.
-4. Never guess beyond the evidence; mark unknowns.
+1. If `.mentor-me/STATE.md` exists, read it first; it records the last known stage and verdicts.
+2. Read the provided files/folders (skim; prioritize README, notes, specs, metrics, org docs).
+3. Collect evidence for: problem validation (real user conversations/tests), v1 definition (spec, scope, in/out list), live product (users, releases, bug reports, metrics), team (people/roles beyond founder, approval flows).
+4. Pick the earliest stage whose gate is NOT passed. If the user's request explicitly targets a later stage, note the conflict.
+5. Never guess beyond the evidence; mark unknowns.
 
 **Output format (exactly):**
 ```

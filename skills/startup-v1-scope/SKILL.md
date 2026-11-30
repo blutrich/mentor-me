@@ -48,3 +48,11 @@ Before approval, challenge the scope:
 - Is there a cheaper way to learn the same thing (manual, concierge, no-code)?
 
 Then give the final recommended scope. Once v1 is live or near-live, offer Stage 3 (`startup-launch-ops`) in one line.
+
+## Context & handoff
+
+Keep this stage's context lean and portable:
+- **On start:** if `.mentor-me/STATE.md` exists in the working folder, read it, then read only the previous stage's handoff: `stage-1-idea.md`. Do not re-read the full history or earlier conversations.
+- **Checkpoint:** after each completed step, write or update `.mentor-me/stage-2-v1.md` with the outputs so far (not the conversation), so a new session can resume mid-stage.
+- **At the gate:** finalize `.mentor-me/stage-2-v1.md` — v1 job sentence, IN/OUT tables, success metric, approved spec (or link to the spec file), gate notes. Keep it to about one page. Then update `.mentor-me/STATE.md` (stage 2, verdict, open items, date).
+- **No file access** (plain chat): print the handoff as one compact block at the gate and tell the user to keep it and paste it in to continue later.

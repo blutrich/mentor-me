@@ -50,3 +50,11 @@ Before recommending the next stage, make the strongest case AGAINST proceeding:
 - Verdict: **Proceed / Pivot / Kill**, plus what evidence would change it
 
 On **Proceed**, offer Stage 2 (`startup-v1-scope`) in one line. On **Pivot/Kill**, restart Step 1 with the new hypothesis.
+
+## Context & handoff
+
+Keep this stage's context lean and portable:
+- **On start:** if `.mentor-me/STATE.md` exists in the working folder, read it, then read only the previous stage's handoff: none (first stage). Do not re-read the full history or earlier conversations.
+- **Checkpoint:** after each completed step, write or update `.mentor-me/stage-1-idea.md` with the outputs so far (not the conversation), so a new session can resume mid-stage.
+- **At the gate:** finalize `.mentor-me/stage-1-idea.md` — problem statement card, the one-feature definition, test plan, gate verdict + kill criteria. Keep it to about one page. Then update `.mentor-me/STATE.md` (stage 1, verdict, open items, date).
+- **No file access** (plain chat): print the handoff as one compact block at the gate and tell the user to keep it and paste it in to continue later.

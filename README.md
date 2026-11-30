@@ -37,6 +37,14 @@ Talk about your startup naturally. The **router** detects which stage you're in 
 - **Transitions:** Proceed → offer next stage; Pivot/Kill → back to Stage 1.
 - **Agent use:** only when classification requires reading files; plain chat is classified inline.
 
+## Context management
+
+- Only skill descriptions sit in context permanently; a stage's full instructions load only when that stage runs, and routing details load on demand.
+- One stage is active at a time. Each stage writes a one-page handoff to `.mentor-me/stage-N-*.md` and updates `.mentor-me/STATE.md`.
+- New sessions resume from `STATE.md` plus the previous stage's handoff, never from full history.
+- Heavy material is read by the `stage-router` agent in its own context, which returns only a verdict.
+- In plain chat without file access, each stage prints a compact handoff block to paste into the next chat.
+
 ## Usage examples
 
 - "I have an idea for an app for climbing gyms" → Stage 1

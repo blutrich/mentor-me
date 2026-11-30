@@ -49,3 +49,11 @@ For the top items:
 - Risk of delegating too fast vs. too slow?
 
 End with a 2-week rollout: what to hand off first.
+
+## Context & handoff
+
+Keep this stage's context lean and portable:
+- **On start:** if `.mentor-me/STATE.md` exists in the working folder, read it, then read only the previous stage's handoff: `stage-3-launch.md`. Do not re-read the full history or earlier conversations.
+- **Checkpoint:** after each completed step, write or update `.mentor-me/stage-4-scale.md` with the outputs so far (not the conversation), so a new session can resume mid-stage.
+- **At the gate:** finalize `.mentor-me/stage-4-scale.md` — decision map table, away-week stall list, delegation plan, 2-week rollout. Keep it to about one page. Then update `.mentor-me/STATE.md` (stage 4, verdict, open items, date).
+- **No file access** (plain chat): print the handoff as one compact block at the gate and tell the user to keep it and paste it in to continue later.

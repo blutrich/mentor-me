@@ -1,6 +1,6 @@
 {
   "name": "mentor-me",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Mentor Me — four-stage founder playbook (idea, v1 scope, launch ops, scale) with a router that detects the user's stage from intent and loads the matching skill. Every stage ends by arguing against the next step.",
   "author": {
     "name": "Ofer Blutrich"

@@ -27,6 +27,7 @@ Detailed intent signals and edge cases: `references/routing-rules.md`.
 
 ## Routing procedure
 
+0. **Resume from state.** If `.mentor-me/STATE.md` exists in the working folder, read it first (and nothing else from `.mentor-me/` yet). Default to its current stage and open item unless the message clearly targets another stage. If the user pastes a handoff block from an earlier chat, treat it as the state.
 1. **Explicit request wins.** If the user names a stage or asks for a specific deliverable (problem interview, v1 spec, bug triage, decision map), route there directly.
 2. **Read intent signals.** Match the message against the signals in `references/routing-rules.md`. Look at verbs and nouns: "idea / validate / is it worth" → 1; "MVP / first version / scope / spec" → 2; "launch / users / bugs / shipping / metrics" → 3; "team / hiring / bottleneck / delegate / without me" → 4.
 3. **Check the evidence gate.** Never skip a stage the user hasn't earned:
@@ -47,6 +48,13 @@ Detailed intent signals and edge cases: `references/routing-rules.md`.
 
 When the stage depends on reading a lot of material (a repo, pitch deck, docs folder, metrics export), delegate to the `stage-router` agent to classify from that material, then continue here with its verdict. For a plain chat message, classify inline — don't spin up the agent.
 
-## Session state
+## Context management
 
-Keep a one-line state note in the conversation when switching stages: `Stage: <n> · Verdict so far: <proceed/pivot/kill/pending> · Open item: <x>`.
+- Load ONE stage skill at a time. When switching stages, rely on that stage's handoff file instead of carrying the previous stage's working detail forward.
+- State lives in files, not in the conversation:
+  - `.mentor-me/STATE.md` — the only file read on every start. Keep it under 30 lines.
+  - `.mentor-me/stage-1-idea.md`, `stage-2-v1.md`, `stage-3-launch.md`, `stage-4-scale.md` — one-page outputs per stage, written by the stage skills.
+- Create `.mentor-me/STATE.md` the first time a stage starts, using the template in `references/state-template.md`.
+- Heavy material (repos, docs, exports) goes to the `stage-router` agent, which reads it in its own context and returns only a verdict.
+- If the conversation is getting long mid-stage, make sure the stage's handoff file is current, then suggest continuing in a fresh chat: the router resumes from `STATE.md`.
+- With no file access, keep a one-line state note in the conversation when switching stages: `Stage: <n> · Verdict: <proceed/pivot/kill/pending> · Open item: <x>`.

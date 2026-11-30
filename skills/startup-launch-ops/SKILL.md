@@ -47,3 +47,11 @@ Template with 5–7 numbers max: acquisition, activation, retention/repeat use, 
 - What's still missing that will hurt in the next 30 days?
 
 Deliver the final trimmed operating system as one compact page. When a team beyond the founder is running it, offer Stage 4 (`startup-scale-delegation`) in one line.
+
+## Context & handoff
+
+Keep this stage's context lean and portable:
+- **On start:** if `.mentor-me/STATE.md` exists in the working folder, read it, then read only the previous stage's handoff: `stage-2-v1.md` (skim `stage-1-idea.md` only if the problem definition is needed). Do not re-read the full history or earlier conversations.
+- **Checkpoint:** after each completed step, write or update `.mentor-me/stage-3-launch.md` with the outputs so far (not the conversation), so a new session can resume mid-stage.
+- **At the gate:** finalize `.mentor-me/stage-3-launch.md` — the one-page operating system: cadence, spec template, triage levels, metrics report template, what was cut. Keep it to about one page. Then update `.mentor-me/STATE.md` (stage 3, verdict, open items, date).
+- **No file access** (plain chat): print the handoff as one compact block at the gate and tell the user to keep it and paste it in to continue later.
