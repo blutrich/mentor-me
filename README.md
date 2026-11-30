@@ -72,6 +72,14 @@ sdd-kit is optional. Without it, Stage 2 writes the spec itself.
 
 No connectors or environment variables required.
 
+## Privacy
+
+Mentor Me collects, sends and stores no data anywhere except your own working folder. It has no MCP servers, hooks or network calls. Stage outputs are written only to `.mentor-me/` in the folder you work in, which you control and can delete at any time.
+
+## Support
+
+Open an issue at https://github.com/blutrich/mentor-me/issues.
+
 ## Credits
 
 Based on Anthropic's founder's playbook for building with Claude.
